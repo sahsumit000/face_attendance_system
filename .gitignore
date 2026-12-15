@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dataset/*
+!dataset/.gitkeep
+attendance/*
+!attendance/.gitkeep
+encodings.pkl
